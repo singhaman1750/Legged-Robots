@@ -26,6 +26,9 @@ A curated collection of papers, videos, tools, and references for legged robotic
 - [Modelling Actuator Dynamics](topics/mechanical-design/modelling-actuator-dynamics.md)
 - [Motor Theory & Dyno / Testing](topics/mechanical-design/motor-theory-and-dyno-testing.md)
 
+### Motor Optimization and Design
+- [Motor Optimization and Design Papers](topics/mechanical-design/motor-optimization-and-design.md)
+
 ### Legged Robot Control
 - [Model-based Control: Quadrupeds](topics/control/model-based-control-quadrupeds.md)
 - [Learning-based Control: Quadrupeds](topics/control/learning-based-control-quadrupeds.md)
