@@ -10,7 +10,7 @@ A curated collection of papers, videos, tools, and references for legged robotic
 
 ## Research Papers
 
-### Legged Robot Mechanical Design
+### [Legged Robot Mechanical Design](topics/mechanical-design/legged-robot-mechanical-design.md)
 
 #### Robot Design
 - [Humanoid Robot Design Papers](topics/mechanical-design/humanoid-robot-design.md)
@@ -26,25 +26,23 @@ A curated collection of papers, videos, tools, and references for legged robotic
 - [Modelling Actuator Dynamics](topics/mechanical-design/modelling-actuator-dynamics.md)
 - [Motor Theory & Dyno / Testing](topics/mechanical-design/motor-theory-and-dyno-testing.md)
 
-### Motor Optimization and Design
-- [Motor Optimization and Design Papers](topics/mechanical-design/motor-optimization-and-design.md)
+### [Motor Optimization and Design](topics/mechanical-design/motor-optimization-and-design.md)
 
-### Legged Robot Control
+### [Legged Robot Control](topics/control/legged-robot-control.md)
 - [Model-based Control: Quadrupeds](topics/control/model-based-control-quadrupeds.md)
 - [Learning-based Control: Quadrupeds](topics/control/learning-based-control-quadrupeds.md)
 - [Interesting Behaviors in Quadrupeds](topics/control/interesting-behaviors-in-quadrupeds.md)
 - [Learning-based Control: Humanoids](topics/control/learning-based-control-humanoids.md)
 
-### Co-design Optimization of Legged Robots
-- [Design Optimization and Co-Design Optimization](topics/co-design/design-and-codesign-optimization.md)
-  - [Surveys](topics/co-design/surveys.md)
-  - [Quadruped: Model-Based Control](topics/co-design/quadruped-model-based.md)
-  - [Quadruped: Reinforcement Learning](topics/co-design/quadruped-rl.md)
-  - [Biped and Humanoid: Model-Based Control](topics/co-design/biped-humanoid-model-based.md)
-  - [Biped and Humanoid: Reinforcement Learning](topics/co-design/biped-humanoid-rl.md)
-  - [Monoped Jumping](topics/co-design/monoped-jumping.md)
-  - [RL-Based Design Generation and Neural Design Policies](topics/co-design/design-generation-neural-policies.md)
-  - [Other Learning-Based and General Methods](topics/co-design/other-methods.md)
+### [Design Optimization and Co-Design Optimization](topics/co-design/design-and-codesign-optimization.md)
+- [Surveys](topics/co-design/surveys.md)
+- [Quadruped: Model-Based Control](topics/co-design/quadruped-model-based.md)
+- [Quadruped: Reinforcement Learning](topics/co-design/quadruped-rl.md)
+- [Biped and Humanoid: Model-Based Control](topics/co-design/biped-humanoid-model-based.md)
+- [Biped and Humanoid: Reinforcement Learning](topics/co-design/biped-humanoid-rl.md)
+- [Monoped Jumping](topics/co-design/monoped-jumping.md)
+- [RL-Based Design Generation and Neural Design Policies](topics/co-design/design-generation-neural-policies.md)
+- [Other Learning-Based and General Methods](topics/co-design/other-methods.md)
 
 ## Hands-on Resources
 - [YouTube Projects and Videos](topics/hands-on/youtube-projects-and-videos.md)
