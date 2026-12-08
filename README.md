@@ -12,19 +12,18 @@ A curated collection of papers, videos, tools, and references for legged robotic
 
 ### [Legged Robot Mechanical Design](topics/mechanical-design/legged-robot-mechanical-design.md)
 
-#### Robot Design
-- [Humanoid Robot Design Papers](topics/mechanical-design/humanoid-robot-design.md)
-- [Quadruped Robot Design Papers](topics/mechanical-design/quadruped-robot-design.md)
-- [Design Principles for Legged Robots](topics/mechanical-design/design-principles.md)
-- [Design Patents](topics/mechanical-design/design-patents.md)
-
-#### Actuators, Gearboxes and Motors
-- [Planetary Gearboxes](topics/mechanical-design/planetary-gearboxes.md)
-- [Cycloidal Gearboxes](topics/mechanical-design/cycloidal-gearboxes.md)
-- [Series Elastic Actuators (SEA)](topics/mechanical-design/series-elastic-actuators.md)
-- [Dual-Motor Actuators](topics/mechanical-design/dual-motor-actuators.md)
-- [Modelling Actuator Dynamics](topics/mechanical-design/modelling-actuator-dynamics.md)
-- [Motor Theory & Dyno / Testing](topics/mechanical-design/motor-theory-and-dyno-testing.md)
+- <a name="robot-design"></a>**Robot Design**
+    - [Humanoid Robot Design Papers](topics/mechanical-design/humanoid-robot-design.md)
+    - [Quadruped Robot Design Papers](topics/mechanical-design/quadruped-robot-design.md)
+    - [Design Principles for Legged Robots](topics/mechanical-design/design-principles.md)
+    - [Design Patents](topics/mechanical-design/design-patents.md)
+- <a name="actuators-gearboxes-and-motors"></a>**Actuators, Gearboxes and Motors**
+    - [Planetary Gearboxes](topics/mechanical-design/planetary-gearboxes.md)
+    - [Cycloidal Gearboxes](topics/mechanical-design/cycloidal-gearboxes.md)
+    - [Series Elastic Actuators (SEA)](topics/mechanical-design/series-elastic-actuators.md)
+    - [Dual-Motor Actuators](topics/mechanical-design/dual-motor-actuators.md)
+    - [Modelling Actuator Dynamics](topics/mechanical-design/modelling-actuator-dynamics.md)
+    - [Motor Theory & Dyno / Testing](topics/mechanical-design/motor-theory-and-dyno-testing.md)
 
 ### [Motor Optimization and Design](topics/mechanical-design/motor-optimization-and-design.md)
 - [Radial Flux Motors](topics/mechanical-design/motor-optimization-and-design.md#radial-flux-motors)

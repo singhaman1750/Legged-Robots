@@ -1,6 +1,6 @@
 # Design Principles for Legged Robots
 
-[← Back to Dashboard](../../README.md)
+[← Back to Dashboard](../../README.md) · [← Legged Robot Mechanical Design](legged-robot-mechanical-design.md)
 
   
-1. **MIT, Design Principles**: Design principles for highly efficient quadrupeds and implementation on the MIT Cheetah robot [[Paper](https://ieeexplore.ieee.org/document/6631038)]
+1. **Design principles for highly efficient quadrupeds and implementation on the MIT Cheetah robot** (MIT, Design Principles). [Paper](https://ieeexplore.ieee.org/document/6631038)
