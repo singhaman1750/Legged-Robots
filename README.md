@@ -27,12 +27,9 @@ A curated collection of papers, videos, tools, and references for legged robotic
 - [Motor Theory & Dyno / Testing](topics/mechanical-design/motor-theory-and-dyno-testing.md)
 
 ### [Motor Optimization and Design](topics/mechanical-design/motor-optimization-and-design.md)
-
-#### [Radial Flux Motors](topics/mechanical-design/motor-optimization-and-design.md#radial-flux-motors)
-
-#### [Axial Flux Motors](topics/mechanical-design/motor-optimization-and-design.md#axial-flux-motors)
-
-#### [Motor as a Variable in Co-Design of Robots](topics/mechanical-design/motor-optimization-and-design.md#motor-as-a-variable-in-co-design-of-robots)
+- [Radial Flux Motors](topics/mechanical-design/motor-optimization-and-design.md#radial-flux-motors)
+- [Axial Flux Motors](topics/mechanical-design/motor-optimization-and-design.md#axial-flux-motors)
+- [Motor as a Variable in Co-Design of Robots](topics/mechanical-design/motor-optimization-and-design.md#motor-as-a-variable-in-co-design-of-robots)
 
 ### [Legged Robot Control](topics/control/legged-robot-control.md)
 - [Model-based Control: Quadrupeds](topics/control/model-based-control-quadrupeds.md)
