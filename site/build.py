@@ -51,7 +51,7 @@ def render(src: Path) -> None:
     m = re.search(r"^# (.+)$", raw, re.M)
     title = m.group(1).strip() if m else src.stem
     body = markdown.markdown(
-        clean(raw, is_index), extensions=["tables", "fenced_code", "sane_lists"]
+        clean(raw, is_index), extensions=["tables", "fenced_code", "sane_lists", "toc"]
     )
     body = rewrite_links(body)
     # scroll wrapper so wide tables can break out of the text column (see style.css)
