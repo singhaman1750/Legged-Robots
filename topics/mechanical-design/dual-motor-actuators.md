@@ -1,6 +1,6 @@
 # Dual-Motor Actuators
 
-[← Back to Dashboard](../../README.md) · [← Legged Robot Mechanical Design](legged-robot-mechanical-design.md)
+[← Back to Dashboard](../../README.md) · [← Actuator and Gearbox Mechanical Design](actuator-and-gearbox-mechanical-design.md)
 
 1. **A Methodology for Designing a Lightweight and Energy-Efficient Kinematically Redundant Actuator** (2022, Brubotics VUB paper, IEEE Robotics and Automation Letters). [Paper](https://ieeexplore.ieee.org/document/9834077)
 2. **DRPD, Dual Reduction Ratio Planetary Drive for Articulated Robot Actuators** (2022, IROS, KAIST, Actuator Design). [Paper](https://ieeexplore.ieee.org/abstract/document/9981201)

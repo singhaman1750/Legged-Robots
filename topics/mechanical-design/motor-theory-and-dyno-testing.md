@@ -1,6 +1,6 @@
 # Motor Theory & Dyno / Testing
 
-[← Back to Dashboard](../../README.md) · [← Legged Robot Mechanical Design](legged-robot-mechanical-design.md)
+[← Back to Dashboard](../../README.md) · [← Actuator and Gearbox Mechanical Design](actuator-and-gearbox-mechanical-design.md)
 
 ## Motor Theory and Design
 

@@ -1,6 +1,6 @@
 # Cycloidal Gearboxes
 
-[← Back to Dashboard](../../README.md) · [← Legged Robot Mechanical Design](legged-robot-mechanical-design.md)
+[← Back to Dashboard](../../README.md) · [← Actuator and Gearbox Mechanical Design](actuator-and-gearbox-mechanical-design.md)
 
 1. **Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot** (Berkely Humanoid Lite). [Paper](https://arxiv.org/abs/2504.17249) · [Documentation](https://berkeley-humanoid-lite.gitbook.io/docs) · [GitHub](https://github.com/HybridRobotics/Berkeley-Humanoid-Lite)
 2. **Experimental comparison of pinwheel and non-pinwheel designs of 3D-printed cycloidal gearing for robotics** (Wesley Roozing's Paper). [Paper](https://ieeexplore.ieee.org/abstract/document/10610250/)

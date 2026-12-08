@@ -1,6 +1,6 @@
 # Planetary Gearboxes
 
-[← Back to Dashboard](../../README.md) · [← Legged Robot Mechanical Design](legged-robot-mechanical-design.md)
+[← Back to Dashboard](../../README.md) · [← Actuator and Gearbox Mechanical Design](actuator-and-gearbox-mechanical-design.md)
 
 1. **Design and Experimental Characterisation of a Novel Quasi-Direct Drive Actuator for Highly Dynamic Robotic Applications** (Quasi-Direct Drive Actuator (ICRA 2024)). [Paper](https://ieeexplore.ieee.org/document/10611567)
 2. **Mini Cheetah: A Platform for Pushing the Limits of Dynamic Quadruped Control** (MIT Mini Cheetah Actuator). [Paper](https://ieeexplore.ieee.org/document/8793865) · [Blog](https://build-its.blogspot.com/2019/12/the-mini-cheetah-robot.html)
